@@ -1,16 +1,12 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
-//
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// GALE POST — Storm-Season Mail Runs over the Kestrel Isles.
+// Eight sorties hauling mail, medicine and keeper's relief between island strips:
+// ring threading, parachute cargo drops scored by distance, graded S-D landings,
+// stall and terrain warnings, crosswind gusts and a marching storm front.
+// Chase and cockpit views, per-system damage (hull, engine, flaps, fuel),
+// twelve refits between flights and a flight-recorder log of every sortie.
+// This entrypoint hands the game in: it stages game/ and screenshots/ into the
+// output directory and writes dossier.json for the judge with the vendored library.
+// Local preview: node serve.ts, then open the printed address in a browser.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
